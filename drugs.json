@@ -1,0 +1,511 @@
+{
+  "drugs": [
+    {
+      "id": "warfarin",
+      "name": "Varfarina",
+      "generic": "warfarin",
+      "class": "Anticoagulante",
+      "interactions": {
+        "drug": [
+          {"with": "Aspirina", "severity": "red", "effect": "Risco aumentado de sangramento grave. Evitar combinação."},
+          {"with": "Ibuprofeno", "severity": "red", "effect": "Aumento do risco de hemorragia GI e alteração do INR."},
+          {"with": "Dipirona", "severity": "yellow", "effect": "Pode potencializar efeito anticoagulante. Monitorar INR."},
+          {"with": "Omeprazol", "severity": "yellow", "effect": "Pode aumentar INR. Monitorar."},
+          {"with": "Ciprofloxacino", "severity": "red", "effect": "Aumento significativo do INR. Risco de sangramento."},
+          {"with": "Azitromicina", "severity": "yellow", "effect": "Possível aumento do INR. Monitorar 2-3 dias."},
+          {"with": "Ceftriaxona", "severity": "yellow", "effect": "Aumento do risco de sangramento. Monitorar INR."},
+          {"with": "Sinvastatina", "severity": "yellow", "effect": "Aumento do risco de sangramento. Monitorar."},
+          {"with": "Tramadol", "severity": "yellow", "effect": "Aumento do INR e risco de sangramento."}
+        ],
+        "food": [
+          {"with": "Alimentos ricos em vitamina K", "severity": "yellow", "effect": "Couve, espinafre, brócolis reduzem efeito. Manter ingestão consistente."},
+          {"with": "Álcool", "severity": "red", "effect": "Aumenta risco de sangramento e altera metabolismo hepático."},
+          {"with": "Alho em excesso", "severity": "yellow", "effect": "Potencializa efeito anticoagulante."},
+          {"with": "Gengibre", "severity": "yellow", "effect": "Aumento do risco de sangramento."},
+          {"with": "Suco de cranberry", "severity": "red", "effect": "Aumento significativo do INR relatado."}
+        ]
+      }
+    },
+    {
+      "id": "metformin",
+      "name": "Metformina",
+      "generic": "metformin",
+      "class": "Antidiabético",
+      "interactions": {
+        "drug": [
+          {"with": "Ciprofloxacino", "severity": "yellow", "effect": "Risco de hipo ou hiperglicemia. Monitorar glicemia."},
+          {"with": "Furosemida", "severity": "yellow", "effect": "Pode reduzir eficácia da metformina."},
+          {"with": "Prednisona", "severity": "yellow", "effect": "Corticoides aumentam glicemia. Ajuste de dose pode ser necessário."},
+          {"with": "Dexametasona", "severity": "yellow", "effect": "Hiperglicemia induzida por corticoide."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Risco de acidose lática. Evitar consumo excessivo."},
+          {"with": "Refeições irregulares", "severity": "yellow", "effect": "Aumenta risco de hipoglicemia. Manter horários."}
+        ]
+      }
+    },
+    {
+      "id": "amlodipine",
+      "name": "Anlodipino",
+      "generic": "amlodipine",
+      "class": "Bloqueador de canal de cálcio",
+      "interactions": {
+        "drug": [
+          {"with": "Sinvastatina", "severity": "yellow", "effect": "Aumenta concentração de sinvastatina. Limitar dose."},
+          {"with": "Atorvastatina", "severity": "green", "effect": "Interação menor, monitorar."}
+        ],
+        "food": [
+          {"with": "Suco de toranja", "severity": "yellow", "effect": "Pode aumentar concentração. Evitar grandes quantidades."},
+          {"with": "Álcool", "severity": "yellow", "effect": "Potencializa hipotensão."}
+        ]
+      }
+    },
+    {
+      "id": "tramadol",
+      "name": "Tramadol",
+      "generic": "tramadol",
+      "class": "Analgésico opioide",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "yellow", "effect": "Aumento do INR."},
+          {"with": "Diazepam", "severity": "red", "effect": "Depressão respiratória grave. Risco de overdose."},
+          {"with": "Lorazepam", "severity": "red", "effect": "Sedação excessiva e depressão respiratória."},
+          {"with": "Haloperidol", "severity": "yellow", "effect": "Aumento do risco de convulsões."},
+          {"with": "Ondansetrona", "severity": "yellow", "effect": "Pode reduzir eficácia analgésica."},
+          {"with": "Ciprofloxacino", "severity": "yellow", "effect": "Aumento do risco de convulsões."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Depressão grave do SNC. Nunca combinar."},
+          {"with": "Suco de toranja", "severity": "yellow", "effect": "Pode aumentar níveis séricos."}
+        ]
+      }
+    },
+    {
+      "id": "lisinopril",
+      "name": "Lisinopril",
+      "generic": "lisinopril",
+      "class": "IECA",
+      "interactions": {
+        "drug": [
+          {"with": "Ibuprofeno", "severity": "yellow", "effect": "Reduz efeito anti-hipertensivo e risco renal."},
+          {"with": "Aspirina", "severity": "yellow", "effect": "Pode reduzir eficácia e aumentar risco renal."},
+          {"with": "Furosemida", "severity": "yellow", "effect": "Risco de hipotensão na primeira dose."},
+          {"with": "Hidroclorotiazida", "severity": "green", "effect": "Combinação comum, monitorar potássio."}
+        ],
+        "food": [
+          {"with": "Alimentos ricos em potássio", "severity": "yellow", "effect": "Banana, laranja, batata podem causar hipercalemia."},
+          {"with": "Sal substituto (KCl)", "severity": "red", "effect": "Risco de hipercalemia grave."},
+          {"with": "Álcool", "severity": "yellow", "effect": "Potencializa hipotensão."}
+        ]
+      }
+    },
+    {
+      "id": "losartan",
+      "name": "Losartana",
+      "generic": "losartan",
+      "class": "BRA",
+      "interactions": {
+        "drug": [
+          {"with": "Ibuprofeno", "severity": "yellow", "effect": "Reduz efeito e risco de lesão renal."},
+          {"with": "Furosemida", "severity": "green", "effect": "Monitorar pressão na introdução."}
+        ],
+        "food": [
+          {"with": "Sal substituto (KCl)", "severity": "red", "effect": "Hipercalemia."},
+          {"with": "Álcool", "severity": "yellow", "effect": "Hipotensão."}
+        ]
+      }
+    },
+    {
+      "id": "atenolol",
+      "name": "Atenolol",
+      "generic": "atenolol",
+      "class": "Betabloqueador",
+      "interactions": {
+        "drug": [
+          {"with": "Verapamilo", "severity": "red", "effect": "Bradicardia grave e bloqueio AV."},
+          {"with": "Insulina", "severity": "yellow", "effect": "Mascara sintomas de hipoglicemia."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "yellow", "effect": "Hipotensão."}
+        ]
+      }
+    },
+    {
+      "id": "metoprolol",
+      "name": "Metoprolol",
+      "generic": "metoprolol",
+      "class": "Betabloqueador",
+      "interactions": {
+        "drug": [
+          {"with": "Tramadol", "severity": "green", "effect": "Pode reduzir metabolismo do tramadol."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "yellow", "effect": "Hipotensão e tontura."}
+        ]
+      }
+    },
+    {
+      "id": "furosemide",
+      "name": "Furosemida",
+      "generic": "furosemide",
+      "class": "Diurético de alça",
+      "interactions": {
+        "drug": [
+          {"with": "Lisinopril", "severity": "yellow", "effect": "Hipotensão de primeira dose."},
+          {"with": "Digoxina", "severity": "red", "effect": "Hipocalemia aumenta toxicidade digitálica."},
+          {"with": "Ibuprofeno", "severity": "yellow", "effect": "Reduz efeito diurético."}
+        ],
+        "food": [
+          {"with": "Alcaçuz", "severity": "yellow", "effect": "Aumenta perda de potássio."},
+          {"with": "Álcool", "severity": "yellow", "effect": "Hipotensão ortostática."}
+        ]
+      }
+    },
+    {
+      "id": "hctz",
+      "name": "Hidroclorotiazida",
+      "generic": "hydrochlorothiazide",
+      "class": "Diurético tiazídico",
+      "interactions": {
+        "drug": [
+          {"with": "Lítio", "severity": "red", "effect": "Aumenta níveis de lítio - toxicidade."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "yellow", "effect": "Hipotensão."}
+        ]
+      }
+    },
+    {
+      "id": "simvastatin",
+      "name": "Sinvastatina",
+      "generic": "simvastatin",
+      "class": "Estatina",
+      "interactions": {
+        "drug": [
+          {"with": "Anlodipino", "severity": "yellow", "effect": "Aumenta risco de miopatia. Máx 20mg."},
+          {"with": "Azitromicina", "severity": "green", "effect": "Risco baixo, mas monitorar."},
+          {"with": "Varfarina", "severity": "yellow", "effect": "Pode aumentar INR."}
+        ],
+        "food": [
+          {"with": "Suco de toranja", "severity": "red", "effect": "Aumenta toxicidade muscular. Evitar."},
+          {"with": "Álcool", "severity": "yellow", "effect": "Aumenta risco hepático."}
+        ]
+      }
+    },
+    {
+      "id": "atorvastatin",
+      "name": "Atorvastatina",
+      "generic": "atorvastatin",
+      "class": "Estatina",
+      "interactions": {
+        "drug": [],
+        "food": [
+          {"with": "Suco de toranja", "severity": "yellow", "effect": "Aumento moderado dos níveis."},
+          {"with": "Álcool", "severity": "yellow", "effect": "Risco hepático."}
+        ]
+      }
+    },
+    {
+      "id": "omeprazole",
+      "name": "Omeprazol",
+      "generic": "omeprazole",
+      "class": "IBP",
+      "interactions": {
+        "drug": [
+          {"with": "Clopidogrel", "severity": "red", "effect": "Reduz ativação do clopidogrel. Usar pantoprazol."},
+          {"with": "Varfarina", "severity": "yellow", "effect": "Pode aumentar INR."}
+        ],
+        "food": []
+      }
+    },
+    {
+      "id": "pantoprazole",
+      "name": "Pantoprazol",
+      "generic": "pantoprazole",
+      "class": "IBP",
+      "interactions": {
+        "drug": [],
+        "food": []
+      }
+    },
+    {
+      "id": "morphine",
+      "name": "Morfina",
+      "generic": "morphine",
+      "class": "Opioide",
+      "interactions": {
+        "drug": [
+          {"with": "Diazepam", "severity": "red", "effect": "Depressão respiratória fatal."},
+          {"with": "Lorazepam", "severity": "red", "effect": "Risco de coma e morte."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Depressão respiratória. Contraindicado."}
+        ]
+      }
+    },
+    {
+      "id": "oxycodone",
+      "name": "Oxicodona",
+      "generic": "oxycodone",
+      "class": "Opioide",
+      "interactions": {
+        "drug": [
+          {"with": "Diazepam", "severity": "red", "effect": "Depressão respiratória."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Risco de overdose."},
+          {"with": "Suco de toranja", "severity": "yellow", "effect": "Aumenta níveis."}
+        ]
+      }
+    },
+    {
+      "id": "dipyrone",
+      "name": "Dipirona",
+      "generic": "dipyrone",
+      "class": "Analgésico",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "yellow", "effect": "Potencializa anticoagulação."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "yellow", "effect": "Aumenta risco hepático."}
+        ]
+      }
+    },
+    {
+      "id": "paracetamol",
+      "name": "Paracetamol",
+      "generic": "paracetamol",
+      "class": "Analgésico",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "green", "effect": "Uso crônico >2g/dia pode aumentar INR."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Hepatotoxicidade grave. Evitar."}
+        ]
+      }
+    },
+    {
+      "id": "ibuprofen",
+      "name": "Ibuprofeno",
+      "generic": "ibuprofen",
+      "class": "AINE",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "red", "effect": "Sangramento GI alto risco."},
+          {"with": "Aspirina", "severity": "yellow", "effect": "Aumenta risco de úlcera."},
+          {"with": "Lisinopril", "severity": "yellow", "effect": "Reduz efeito anti-hipertensivo."},
+          {"with": "Furosemida", "severity": "yellow", "effect": "Reduz diurese."},
+          {"with": "Enoxaparina", "severity": "red", "effect": "Sangramento."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Úlcera gástrica e sangramento."},
+          {"with": "Estômago vazio", "severity": "yellow", "effect": "Irritação gástrica. Tomar com comida."}
+        ]
+      }
+    },
+    {
+      "id": "aspirin",
+      "name": "Aspirina",
+      "generic": "aspirin",
+      "class": "Antiplaquetário",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "red", "effect": "Sangramento grave."},
+          {"with": "Ibuprofeno", "severity": "yellow", "effect": "Risco GI."},
+          {"with": "Clopidogrel", "severity": "yellow", "effect": "Dupla antiagregação - sangramento."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Sangramento GI."}
+        ]
+      }
+    },
+    {
+      "id": "clopidogrel",
+      "name": "Clopidogrel",
+      "generic": "clopidogrel",
+      "class": "Antiplaquetário",
+      "interactions": {
+        "drug": [
+          {"with": "Omeprazol", "severity": "red", "effect": "Inibe ativação. Usar pantoprazol."},
+          {"with": "Aspirina", "severity": "yellow", "effect": "Sangramento aumentado."}
+        ],
+        "food": []
+      }
+    },
+    {
+      "id": "enoxaparin",
+      "name": "Enoxaparina",
+      "generic": "enoxaparin",
+      "class": "Anticoagulante",
+      "interactions": {
+        "drug": [
+          {"with": "Ibuprofeno", "severity": "red", "effect": "Sangramento."},
+          {"with": "Aspirina", "severity": "red", "effect": "Hemorragia."}
+        ],
+        "food": []
+      }
+    },
+    {
+      "id": "ceftriaxone",
+      "name": "Ceftriaxona",
+      "generic": "ceftriaxone",
+      "class": "Antibiótico",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "yellow", "effect": "Aumenta INR."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "green", "effect": "Sem reação dissulfiram, mas evitar."}
+        ]
+      }
+    },
+    {
+      "id": "azithromycin",
+      "name": "Azitromicina",
+      "generic": "azithromycin",
+      "class": "Antibiótico",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "yellow", "effect": "Possível aumento INR."}
+        ],
+        "food": []
+      }
+    },
+    {
+      "id": "amox-clav",
+      "name": "Amoxicilina+Clavulanato",
+      "generic": "amoxicillin-clavulanate",
+      "class": "Antibiótico",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "yellow", "effect": "Pode aumentar INR."}
+        ],
+        "food": []
+      }
+    },
+    {
+      "id": "ciprofloxacin",
+      "name": "Ciprofloxacino",
+      "generic": "ciprofloxacin",
+      "class": "Antibiótico",
+      "interactions": {
+        "drug": [
+          {"with": "Varfarina", "severity": "red", "effect": "Aumento grave do INR."},
+          {"with": "Metformina", "severity": "yellow", "effect": "Altera glicemia."},
+          {"with": "Tramadol", "severity": "yellow", "effect": "Risco de convulsão."}
+        ],
+        "food": [
+          {"with": "Laticínios", "severity": "yellow", "effect": "Reduz absorção. Tomar 2h antes ou 6h depois."},
+          {"with": "Suco de laranja fortificado com cálcio", "severity": "yellow", "effect": "Quelação."}
+        ]
+      }
+    },
+    {
+      "id": "levothyroxine",
+      "name": "Levotiroxina",
+      "generic": "levothyroxine",
+      "class": "Hormônio tireoidiano",
+      "interactions": {
+        "drug": [
+          {"with": "Omeprazol", "severity": "yellow", "effect": "Reduz absorção."},
+          {"with": "Ciprofloxacino", "severity": "yellow", "effect": "Reduz absorção."}
+        ],
+        "food": [
+          {"with": "Soja", "severity": "yellow", "effect": "Reduz absorção. Intervalo 4h."},
+          {"with": "Café", "severity": "yellow", "effect": "Tomar 30-60min antes do café."},
+          {"with": "Fibras em excesso", "severity": "green", "effect": "Pode reduzir absorção."}
+        ]
+      }
+    },
+    {
+      "id": "prednisone",
+      "name": "Prednisona",
+      "generic": "prednisone",
+      "class": "Corticoide",
+      "interactions": {
+        "drug": [
+          {"with": "Metformina", "severity": "yellow", "effect": "Hiperglicemia."},
+          {"with": "Ibuprofeno", "severity": "yellow", "effect": "Aumenta risco de úlcera."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "yellow", "effect": "Irritação gástrica."},
+          {"with": "Sal em excesso", "severity": "yellow", "effect": "Retenção hídrica."}
+        ]
+      }
+    },
+    {
+      "id": "dexamethasone",
+      "name": "Dexametasona",
+      "generic": "dexamethasone",
+      "class": "Corticoide",
+      "interactions": {
+        "drug": [
+          {"with": "Metformina", "severity": "yellow", "effect": "Hiperglicemia."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "yellow", "effect": "Risco GI."}
+        ]
+      }
+    },
+    {
+      "id": "diazepam",
+      "name": "Diazepam",
+      "generic": "diazepam",
+      "class": "Benzodiazepínico",
+      "interactions": {
+        "drug": [
+          {"with": "Tramadol", "severity": "red", "effect": "Depressão respiratória."},
+          {"with": "Morfina", "severity": "red", "effect": "Risco de morte."},
+          {"with": "Oxicodona", "severity": "red", "effect": "Overdose."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Sedação fatal."},
+          {"with": "Suco de toranja", "severity": "yellow", "effect": "Aumenta níveis."}
+        ]
+      }
+    },
+    {
+      "id": "lorazepam",
+      "name": "Lorazepam",
+      "generic": "lorazepam",
+      "class": "Benzodiazepínico",
+      "interactions": {
+        "drug": [
+          {"with": "Tramadol", "severity": "red", "effect": "Depressão respiratória."},
+          {"with": "Morfina", "severity": "red", "effect": "Risco alto."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Perigo."}
+        ]
+      }
+    },
+    {
+      "id": "haloperidol",
+      "name": "Haloperidol",
+      "generic": "haloperidol",
+      "class": "Antipsicótico",
+      "interactions": {
+        "drug": [
+          {"with": "Tramadol", "severity": "yellow", "effect": "Reduz limiar convulsivo."}
+        ],
+        "food": [
+          {"with": "Álcool", "severity": "red", "effect": "Sedação excessiva."}
+        ]
+      }
+    },
+    {
+      "id": "ondansetron",
+      "name": "Ondansetrona",
+      "generic": "ondansetron",
+      "class": "Antiemético",
+      "interactions": {
+        "drug": [
+          {"with": "Tramadol", "severity": "yellow", "effect": "Reduz analgesia."}
+        ],
+        "food": []
+      }
+    }
+  ]
+}
